@@ -1,0 +1,22 @@
+[
+  {"query": "şu auth sistemi refactor'u için opus ve iki sonnet'ten ayrı ayrı plan al, sonra hepsini birleştirip tek plan çıkar", "should_trigger": true},
+  {"query": "bu migration stratejisi kritik, tek modele güvenmek istemiyorum — birkaç farklı modele bağımsız planlatıp en iyilerini harmanlayalım", "should_trigger": true},
+  {"query": "3 model çalıştır aynı görev için, farklı açılardan baksınlar, sonra sen füzyon yapıp nihai planı ver", "should_trigger": true},
+  {"query": "cache invalidation tasarımı zor. opus + sonnet panel yapıp yaklaşımları karşılaştıralım mı", "should_trigger": true},
+  {"query": "farklı modellerden bağımsız fikir toplayıp bir kontrolcü modelle tek nihai plana indir", "should_trigger": true},
+  {"query": "let opus and sonnet each design this queue system independently, then you fuse the best parts into one plan", "should_trigger": true},
+  {"query": "bu API redesign için model fusion yapalım, birden fazla bakış açısı görmek istiyorum önce", "should_trigger": true},
+  {"query": "opus 4.7, sonnet 5 ve sonnet 4.6'dan plan iste, sonra fable ile birleştirip nihai planı çıkar", "should_trigger": true},
+  {"query": "şu şema değişikliğini birkaç modele bağımsız planlatıp çelişkileri sen çöz, tek plan istiyorum", "should_trigger": true},
+  {"query": "bu dağıtık kilit mekanizmasını farklı modellere ayrı ayrı tasarlatıp sonra sentezleyebilir misin", "should_trigger": true},
+  {"query": "şu Modeller tablosuna region_id kolonu ekleyen bir migration yaz", "should_trigger": false},
+  {"query": "bu yeni bildirim özelliği için bir implementasyon planı çıkar, adım adım", "should_trigger": false},
+  {"query": "bu chatbot için hangi AI modelini seçmeliyim, gpt-4 mü claude mu, maliyet ve kalite açısından", "should_trigger": false},
+  {"query": "şu ML modelinin doğruluğu düşük, feature engineering ve hiperparametre önerileri ver", "should_trigger": false},
+  {"query": "bu race condition problemine birden fazla çözüm yaklaşımı öner, artılarını eksilerini yaz", "should_trigger": false},
+  {"query": "opus'a bir sorayım dedim: şu deadlock neden oluşuyor sence, stack trace şurada", "should_trigger": false},
+  {"query": "şu 3 controller dosyasını incele ve ortak bir refactor planı çıkar", "should_trigger": false},
+  {"query": "veritabanı data model'ini yeniden tasarla, üçüncü normal forma getir", "should_trigger": false},
+  {"query": "bu ödeme entegrasyonunu nasıl kuracağımıza dair bir tasarım dokümanı yaz", "should_trigger": false},
+  {"query": "bu sorguyu farklı şekillerde optimize etmenin yollarını listele, index önerileriyle", "should_trigger": false}
+]
